@@ -1,0 +1,4 @@
+Users: 270896
+Movies: 45115
+Ratings: 26024289
+Sparsity: 0.9979
